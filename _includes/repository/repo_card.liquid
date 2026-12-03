@@ -1,0 +1,17 @@
+{% assign r = include.item %}
+{% assign parts = r.repo | split: '/' %}
+<a class="repo-card" href="https://github.com/{{ r.repo }}" target="_blank" rel="noopener">
+  <div class="repo-card-head">
+    <i class="fa-brands fa-github" aria-hidden="true"></i>
+    <span class="repo-card-name">
+      {%- unless site.data.repositories.github_users contains parts[0] -%}<span class="repo-card-owner">{{ parts[0] }}/</span>{%- endunless -%}
+      {{- parts[1] -}}
+    </span>
+    {% if r.note %}<span class="repo-card-note">{{ r.note }}</span>{% endif %}
+  </div>
+  {% if r.description %}<p class="repo-card-desc">{{ r.description }}</p>{% endif %}
+  <div class="repo-card-meta">
+    {% if r.language %}<span class="repo-card-lang">{{ r.language }}</span>{% endif %}
+    {% for t in r.tags %}<span class="repo-card-tag">{{ t }}</span>{% endfor %}
+  </div>
+</a>

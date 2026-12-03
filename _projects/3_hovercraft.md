@@ -5,14 +5,14 @@ img: assets/img/publication_preview/hovercraft.png
 description: Semester project on distributed formation control using Model Predictive Control (DMPC), culminating in a paper for ICRA 2025.
 importance: 1
 category: university-and-research
-related_publications: false
+related_publications: true
 ---
 
 This semester project at EPFL has been devoted to the deployment of Distributed Model Predictive Control (DMPC) algorithms for achieving formation control of miniature hovercraft. 
 
 The project has been conducted within the [Predictive Control Lab](https://www.epfl.ch/labs/la3/) under the supervision of Prof. *Colin Jones*, Roland Schwan and Gösta Stomberg. 
 
-This work culminated in a paper submitted to the **International Conference on Robotics and Automation** (ICRA) 2025. (see [publications](/publications) for more details).
+We published the hovercraft formation experiments at ICRA 2025 {% cite stomberg2025hovercraft %}.
 
 The project aims to develop a decentralized control framework for multiple hovercraft agents operating on an air-hockey table.
 

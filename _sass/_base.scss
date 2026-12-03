@@ -544,6 +544,87 @@ footer.sticky-bottom {
   }
 }
 
+// Static repository cards (no external image services)
+.repo-profile-link {
+  margin-bottom: 1rem;
+}
+
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.repo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 6px;
+  background-color: var(--global-card-bg-color);
+  color: var(--global-text-color);
+  transition: border-color 0.15s ease;
+
+  &:hover,
+  &:focus-visible {
+    border-color: var(--global-theme-color);
+    text-decoration: none;
+    color: var(--global-text-color);
+  }
+}
+
+.repo-card-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.repo-card-name {
+  font-weight: 600;
+  color: var(--global-theme-color);
+  overflow-wrap: anywhere;
+}
+
+.repo-card-owner {
+  font-weight: 400;
+  color: var(--global-text-color-light);
+}
+
+.repo-card-note {
+  margin-left: auto;
+  font-size: 0.75rem;
+  color: var(--global-text-color-light);
+}
+
+.repo-card-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  flex-grow: 1;
+}
+
+.repo-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+}
+
+.repo-card-lang {
+  font-weight: 600;
+  margin-right: 0.25rem;
+  color: var(--global-text-color-light);
+}
+
+.repo-card-tag {
+  padding: 0.05rem 0.45rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 999px;
+  color: var(--global-text-color-light);
+}
+
 // Blog
 
 .header-bar {

@@ -11,3 +11,11 @@ assets/libs/
 node_modules/
 vendor
 .idea
+# privacy guard: never publish private working files
+career_facts*
+*.tex
+/cv/
+/references*
+*private*
+
+/.local-cv/

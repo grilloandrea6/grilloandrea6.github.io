@@ -5,10 +5,12 @@ description: Enhancing the Pleurobot's capabilities with real-time control, ROS2
 img: assets/img/pleurobot.png
 importance: 1
 category: university-and-research
-related_publications: false
+related_publications: true
 ---
 
 This project focuses on developing firmware and communication systems for the sensorized **Pleurobot**, a bio-inspired robot mimicking the locomotion of the salamander _Pleurodeles waltl_. The project was conducted at **BIOROB - EPFL**, under the supervision of Prof. *Auke Jan Ijspeert* and Dr. *Qiyuan Fu*.
+
+I co-authored the Polymander II paper describing the robot’s contact and flow sensors, published at ICRA 2026 {% cite fu2026polymander %}.
 
 You can find the pdf version of the report for this project [here](/assets/pdf/Andrea Grillo - Firmware development for a sensorized Pleurobot_reviewed.pdf).
 

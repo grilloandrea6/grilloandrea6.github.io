@@ -1,15 +1,78 @@
+# Repositories page data, rendered as static cards at build time (no external image services).
+# Fields: repo (owner/name, required), description, language, tags (list), note (optional, e.g. "fork", "lab repository").
+# Descriptions are written here on purpose: several repos have no or generic GitHub descriptions,
+# and the page should say what Andrea did. Selection reviewed 2 Dec 2026 across all public repos.
+# energy_monitoring_stallaini is left out until its README reflects the current system (Andrea, 2 Dec 2026).
+
 github_users:
   - grilloandrea6
 
-repo_description_lines_max: 2
+repo_groups:
+  - title: Featured
+    repos:
+      - repo: A2R-Lab/AccelMPC
+        description: >-
+          PCB design files, firmware and FPGA solver code behind AccelMPC (IEEE RA-L, accepted December 2026):
+          1 kHz onboard constrained MPC with dynamic obstacles on a 35 g Crazyflie.
+        language: Vitis HLS C++ · C · Python
+        tags: [FPGA, Artix-7, PCB, FreeRTOS, MPC]
+        note: lab repository
+      - repo: PREDICT-EPFL/holohover
+        description: >-
+          Distributed MPC on a fleet of miniature hovercraft. I built the software infrastructure:
+          communication, distributed startup, synchronization and motion-capture integration.
+          Docker setup in PREDICT-EPFL/holohover-docker.
+        language: C++ · C
+        tags: [ROS 2, distributed MPC, multi-robot]
+        note: lab repository
 
-github_repos:
-  - PREDICT-EPFL/holohover
-  - PREDICT-EPFL/holohover-docker
-  - grilloandrea6/mpc-project
-  - grilloandrea6/embedded-system-design
-  - grilloandrea6/system-programming-SOC
-  - grilloandrea6/mobile-robotics-project
-  - grilloandrea6/aerial-robotics-project
-  - grilloandrea6/DLAV-project
+  - title: Embedded and systems projects
+    repos:
+      - repo: grilloandrea6/ReLUQP-py
+        description: >-
+          Fork of a GPU-accelerated QP solver for MPC. I added configurable quantization and matrix caching
+          to study reduced-precision solving.
+        language: Python
+        tags: [GPU, quantization, MPC]
+        note: fork with own work
+      - repo: grilloandrea6/sensoriPaquitop
+        description: Firmware for the STM32G0 sensor boards of the Paquitop mobile robot (PIC4SeR, Politecnico di Torino), reporting over CAN.
+        language: C
+        tags: [STM32, CAN, firmware]
+      - repo: grilloandrea6/KeepOrTrash
+        description: A small self-hosted web app for reviewing Immich photos one at a time. It uses the Immich API, runs in Docker and never hard-deletes.
+        language: TypeScript
+        tags: [self-hosting, Docker]
 
+  - title: Coursework
+    repos:
+      - repo: grilloandrea6/embedded-system-design
+        description: Exercises from the EPFL course Embedded System Design.
+        language: Verilog
+        tags: [FPGA, hardware design]
+      - repo: grilloandrea6/system-programming-SOC
+        description: Exercises from the EPFL course System Programming for Systems on Chip.
+        language: C
+        tags: [SoC, embedded]
+      - repo: grilloandrea6/distributedAlgorithms
+        description: Perfect links, FIFO broadcast and lattice agreement for crash-prone asynchronous processes (EPFL CS-451, grade 6/6).
+        language: Java
+        tags: [distributed systems]
+      - repo: grilloandrea6/mobile-robotics-project
+        description: Thymio navigation combining vision, global and local navigation and a Kalman filter (EPFL Basics of Mobile Robotics, team project).
+        language: Jupyter Notebook
+        tags: [robotics, estimation]
+      - repo: grilloandrea6/aerial-robotics-project
+        description: Autonomous Crazyflie mission in the Webots simulator for the EPFL Aerial Robotics course (MICRO-502).
+        language: Python
+        tags: [drones]
+        note: fork with own work
+      - repo: grilloandrea6/mpc-project
+        description: Rocket MPC project for the EPFL course Model Predictive Control (team project).
+        language: MATLAB
+        tags: [MPC, control]
+      - repo: grilloandrea6/DLAV-project
+        description: The UniTraj trajectory-prediction framework by VITA, adapted for the EPFL course Deep Learning for Autonomous Vehicles.
+        language: Python
+        tags: [deep learning, PyTorch]
+        note: fork with own work

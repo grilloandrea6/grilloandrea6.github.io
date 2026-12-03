@@ -8,11 +8,11 @@ middle_name:
 last_name: Grillo
 contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Andrea Grillo. EPFL MSc Student in Robotics.
+  Andrea Grillo – embedded systems, FPGA acceleration and GPU infrastructure engineer. MSc Robotics EPFL 2026, based in Switzerland.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: robotics, control-systems, embedded-systems, MPC, distributed-systems
+keywords: robotics, control-systems, embedded-systems, embedded-firmware, FPGA, hardware-acceleration, GPU-cluster, Slurm, MPC, distributed-systems
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🤖 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -30,7 +30,7 @@ back_to_top: true # set to false to disable the back to top button
 repo_theme_light: default # https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md
 repo_theme_dark: dark # https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md
 repo_trophies:
-  enabled: true
+  enabled: false
   theme_light: flat # https://github.com/ryo-ma/github-profile-trophy
   theme_dark: gitdimmed # https://github.com/ryo-ma/github-profile-trophy
 
@@ -212,7 +212,6 @@ plugins:
 #  - jekyll-archives
   - jekyll-email-protect
   - jekyll-feed
-  - jekyll-get-json
   - jekyll-imagemagick
   - jekyll-jupyter-notebook
   - jekyll-link-attributes
@@ -276,8 +275,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Grillo]
+  first_name: [Andrea, A.]
 
   style: apa
   locale: en
@@ -628,12 +627,8 @@ third_party_libraries:
     version: "2.1.8"
 
 # -----------------------------------------------------------------------------
-# Get external JSON data
+# JSON Resume layout defaults
 # -----------------------------------------------------------------------------
-
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
 
 jsonresume:
   - basics
