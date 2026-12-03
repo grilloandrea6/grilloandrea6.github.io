@@ -202,6 +202,7 @@ exclude:
   - vendor
   - _posts/
   - _pages/blog.md
+  - assets/jupyter/ # template sample notebook; building it needs Jupyter, which the deploy no longer installs
 
 keep_files:
   - CNAME
