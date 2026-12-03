@@ -10,8 +10,8 @@ ninja.data = [{
       window.location.href = "/";
     },
   },{id: "nav-cv",
-          title: "cv",
-          description: "You can download the PDF version of my CV by clicking on the button on the right.",
+          title: "CV",
+          description: "Embedded systems, FPGA acceleration and GPU infrastructure.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-repositories",
           title: "repositories",
-          description: "",
+          description: "Code behind my projects. Cards link to GitHub.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/repositories/";
@@ -77,6 +77,11 @@ ninja.data = [{
           description: "Developing a sustainable off-grid energy system, including photovoltaic and water management, remote control and automation features.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/8_stallaini/";
+            },},{id: "projects-a2r-lab-gpu-cluster",
+          title: 'A2R Lab GPU cluster',
+          description: "A shared computing environment for robotics researchers at Dartmouth.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/gpu-cluster/";
             },},{
         id: 'social-email',
         title: 'email',
