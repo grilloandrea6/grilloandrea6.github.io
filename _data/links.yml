@@ -1,4 +1,3 @@
 # Stable short links on this site. grilloandrea6.github.io/accelmpc (and /AccelMPC) redirect here.
-# The CVs point to grilloandrea6.github.io/accelmpc: change the target below when the
-# AccelMPC project website goes live, and every CV link follows.
-accelmpc: https://github.com/A2R-Lab/AccelMPC
+# Older CVs point to grilloandrea6.github.io/accelmpc; current CVs and site pages link the project page directly.
+accelmpc: https://a2r-lab.org/AccelMPC/
