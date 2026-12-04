@@ -37,7 +37,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/repositories/";
           },
-        },{id: "projects-distributed-algorithms-project",
+        },{id: "projects-accelmpc",
+          title: 'AccelMPC',
+          description: "FPGA-accelerated model predictive control running at 1 kHz on a 35 g nano-drone (master&#39;s thesis, IEEE RA-L).",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/0_accelmpc/";
+            },},{id: "projects-distributed-algorithms-project",
           title: 'Distributed Algorithms Project',
           description: "Reliable communication and agreement abstractions for decentralized systems.",
           section: "Projects",handler: () => {
