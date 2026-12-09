@@ -12,7 +12,7 @@ repo_groups:
     repos:
       - repo: A2R-Lab/AccelMPC
         description: >-
-          PCB design files, firmware and FPGA solver code behind AccelMPC (IEEE RA-L, accepted December 2026):
+          PCB design files, firmware and FPGA solver code behind AccelMPC (IEEE RA-L, accepted November 2026):
           1 kHz onboard constrained MPC with dynamic obstacles on a 35 g Crazyflie.
         language: Vitis HLS C++ · C · Python
         tags: [FPGA, Artix-7, PCB, FreeRTOS, MPC]
