@@ -77,6 +77,11 @@ ninja.data = [{
           description: "Developing a flexible, modular framework for onboard electronics and software in a sustainable hydrogen-powered boat.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/6_ssb/";
+            },},{id: "projects-object-tracking-on-an-fpga-soc",
+          title: 'Object Tracking on an FPGA SoC',
+          description: "Profiling a soft-core system on FPGA and moving the bottleneck into custom Verilog, from 0.6 s to 240 µs per frame.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/7_esd/";
             },},{id: "projects-stallaini-energy-and-automation-system",
           title: 'Stallaini Energy and Automation system',
           description: "Developing a sustainable off-grid energy system, including photovoltaic and water management, remote control and automation features.",
