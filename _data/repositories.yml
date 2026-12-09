@@ -47,9 +47,11 @@ repo_groups:
   - title: Coursework
     repos:
       - repo: grilloandrea6/embedded-system-design
-        description: Exercises from the EPFL course Embedded System Design.
-        language: Verilog
-        tags: [FPGA, hardware design]
+        description: >-
+          Object detection and pan-tilt tracking on an OpenRISC soft-core SoC on FPGA (EPFL CS-476, with Riccardo Lionetto).
+          A custom Verilog camera module cut the per-frame time from 0.6 s to 240 µs. Also the course's weekly exercises.
+        language: Verilog · C
+        tags: [FPGA, hardware acceleration, profiling]
       - repo: grilloandrea6/system-programming-SOC
         description: Exercises from the EPFL course System Programming for Systems on Chip.
         language: C
